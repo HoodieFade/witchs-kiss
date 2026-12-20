@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-label="The pocket goes where the touch lands" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="1000" height="650" rx="14" fill="#071426"/>
+<text x="40" y="58" font-size="30" font-weight="700" text-anchor="start" fill="#ffffff">The pocket goes where the touch lands</text>
+<text x="40" y="90" font-size="19" font-weight="400" text-anchor="start" fill="#cfe2f7">79% of all touches on a round bowl land 20 to 60 mm below the rim</text>
+<text x="40" y="138" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">Front wall, cut in half</text>
+<text x="640" y="138" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">Touches at each depth</text>
+<path d="M391.0 170.0L421.6 222.5L427.3 275.0L383.4 338.0L327.8 401.0L267.7 474.5L202.2 548.0L145.7 621.5L145.7 621.5L191.9 548.0L254.9 464.0L309.5 380.0L345.2 296.0L355.7 233.0L351.5 170.0z" fill="#18a3b8" opacity="0.28"/>
+<rect x="40" y="212" width="920" height="84" fill="#e0447a" opacity="0.13"/>
+<path d="M351.5 170.0L355.7 233.0L345.2 296.0L309.5 380.0L254.9 464.0L191.9 548.0L145.7 621.5" fill="none" stroke="#e0447a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M391.0 170.0L421.6 222.5L427.3 275.0L383.4 338.0L327.8 401.0L267.7 474.5L202.2 548.0L145.7 621.5" fill="none" stroke="#18a3b8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40" y1="170" x2="960" y2="170" stroke="#cfe2f7" />
+<text x="40" y="162" font-size="18" font-weight="400" text-anchor="start" fill="#cfe2f7">rim</text>
+<text x="40" y="281" font-size="18" font-weight="400" text-anchor="start" fill="#cfe2f7">50 mm</text>
+<text x="40" y="386" font-size="18" font-weight="400" text-anchor="start" fill="#cfe2f7">100 mm</text>
+<text x="40" y="491" font-size="18" font-weight="400" text-anchor="start" fill="#cfe2f7">150 mm</text>
+<text x="40" y="596" font-size="18" font-weight="400" text-anchor="start" fill="#cfe2f7">200 mm</text>
+<path d="M640 171h4.800000000000001a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-4.800000000000001z" fill="#e0447a"/>
+<path d="M640 192h48.800000000000004a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-48.800000000000004z" fill="#e0447a"/>
+<path d="M640 213h141.20000000000002a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-141.20000000000002z" fill="#e0447a"/>
+<path d="M640 234h255.60000000000002a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-255.60000000000002z" fill="#e0447a"/>
+<text x="909.6" y="250" font-size="18" font-weight="700" text-anchor="start" fill="#ffffff">59</text>
+<path d="M640 255h211.60000000000002a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-211.60000000000002z" fill="#e0447a"/>
+<path d="M640 276h172a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-172z" fill="#e0447a"/>
+<path d="M640 297h66.4a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-66.4z" fill="#e0447a"/>
+<path d="M640 318h18a4 4 0 0 1 4 4v11a4 4 0 0 1 -4 4h-18z" fill="#e0447a"/>
+<line x1="640" y1="170" x2="640" y2="380" stroke="#cfe2f7" />
+<line x1="190" y1="618" x2="226" y2="618" stroke="#e0447a" stroke-width="4" stroke-linecap="round"/>
+<text x="238" y="625" font-size="20" font-weight="400" text-anchor="start" fill="#ffffff">Round front</text>
+<line x1="400" y1="618" x2="436" y2="618" stroke="#18a3b8" stroke-width="4" stroke-linecap="round"/>
+<text x="448" y="625" font-size="20" font-weight="400" text-anchor="start" fill="#ffffff">Shape 155</text>
+</svg>
