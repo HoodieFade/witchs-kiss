@@ -60,6 +60,8 @@ deno run --allow-read --allow-write charts.ts    # draw the charts
 
 The random seeds are fixed, so you get exactly the same numbers.
 
+The video covers the common bowls, the new shapes and the final check. The 10,000 men and the wrong guesses were added for this repo.
+
 ## What is inside
 
 | Where | What |
