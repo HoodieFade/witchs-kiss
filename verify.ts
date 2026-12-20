@@ -1,4 +1,4 @@
-// Recounts every kiss from the CSV files. A kiss is a gap of 0 mm or less.
+// Recounts every sit and every kiss from the CSV files. A kiss is a gap of 0 mm or less.
 // deno run --allow-read verify.ts
 const table = async (name: string) =>
   (await Deno.readTextFile(`data/${name}.csv`)).trim().split("\n").map((line) => line.split(","));
@@ -11,6 +11,15 @@ const count = async (name: string) => {
       : []
   );
 };
+
+let total = 0;
+console.log("sits saved in data/");
+for (const name of ["1-common-bowls", "2-new-shapes", "3-final-check", "4-ten-thousand", "5-what-if-sits"]) {
+  const sits = (await count(name)).reduce((sum, b) => sum + b.of, 0);
+  total += sits;
+  console.log(`  ${name.padEnd(15)} ${sits.toLocaleString("en-US").padStart(8)}`);
+}
+console.log(`  ${"total".padEnd(15)} ${total.toLocaleString("en-US").padStart(8)}`);
 
 for (const name of ["1-common-bowls", "3-final-check", "4-ten-thousand"]) {
   console.log(`\n${name}`);
@@ -29,6 +38,13 @@ console.log(
 const walls = new Map((await table("walls")).slice(1).map((w) => [w[0], Number(w[1])]));
 const wrong = shapes.filter((s) => walls.get(s.bowl) !== s.kissed);
 console.log(`  ${wrong.length} shapes disagree with walls.csv`);
+
+const guesses = await count("5-what-if-sits");
+const saved = (await Deno.readTextFile("data/5-what-if.csv")).trim().split("\n").slice(1);
+const off = saved.filter((row, i) =>
+  !row.endsWith(`,${guesses[2 * i].kissed},${guesses[2 * i + 1].kissed},${row.split(",").pop()}`)
+);
+console.log(`\n5-what-if, ${saved.length} guesses, ${off.length} disagree with the saved sits`);
 
 for (const name of ["3-final-check", "4-ten-thousand"]) {
   const b = await count(name);

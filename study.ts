@@ -107,7 +107,7 @@ await save(
   men10k.map((p, i) => [...about(p.man, i), ...big.map((b) => b.gaps[i])]),
 );
 
-// 5. what if the assumptions are wrong
+// 5. what if the assumptions are wrong, 2,000 men for each guess, again a different seed
 const doubts: [string, Partial<Assumed>][] = [
   ["as in the study", {}],
   ["hangs straighter, 18 degrees", { restAngle: 18 }],
@@ -120,11 +120,24 @@ const doubts: [string, Partial<Assumed>][] = [
   ["stops twice as fast", { damping: 0.28 }],
   ["sits anywhere on the seat", { seatSpread: 24 }],
 ];
-const what = doubts.map(([name, change]) => {
-  const people = crowd(2000, randomizer(155), { ...ASSUMED, ...change });
-  const round = seatAll(ROUND, people).kisses, best = seatAll(winner.wall, people).kisses;
-  return [name, round, best, Math.round((1 - best / round) * 100)];
+const tested = doubts.map(([name, change]) => {
+  const people = crowd(2000, randomizer(2026), { ...ASSUMED, ...change });
+  return { name, round: seatAll(ROUND, people), best: seatAll(winner.wall, people) };
 });
+const what = tested.map((t) => [
+  t.name,
+  t.round.kisses,
+  t.best.kisses,
+  Math.round((1 - t.best.kisses / t.round.kisses) * 100),
+]);
+await save(
+  "5-what-if-sits",
+  ["man", ...tested.flatMap((_, i) => [`gap_round_front_${i + 1}`, `gap_shape_155_${i + 1}`])],
+  Array.from(
+    { length: 2000 },
+    (_, m) => [m + 1, ...tested.flatMap((t) => [t.round.gaps[m], t.best.gaps[m]])],
+  ),
+);
 await save(
   "5-what-if",
   ["assumption", "round_kisses_of_2000", "shape_155_kisses_of_2000", "fewer_percent"],

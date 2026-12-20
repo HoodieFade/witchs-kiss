@@ -2,7 +2,7 @@
 
 You sit down, and the cold front wall of the toilet touches you. Every man knows it.
 
-So here are 236,000 virtual sits, 246 toilet bowls, and one shape that kisses **82% fewer men** than a regular round bowl.
+Here 500 virtual men sat on each of 6 common toilets. Then a new bowl was designed for them and tested on 1,000 men it had never seen. It touched them **82% less often** than a regular round one.
 
 ![A man sits down on a round toilet and gets kissed](media/sitting-down.gif)
 
@@ -53,14 +53,29 @@ If you get below 81, open an issue with your numbers.
 ## Run everything again
 
 ```sh
-deno run --allow-read verify.ts                  # recount every kiss from the saved data
-deno run --allow-read --allow-write study.ts     # all 236,000 sits, about a minute
+deno run --allow-read verify.ts                  # count every sit and every kiss in the saved data
+deno run --allow-read --allow-write study.ts     # run the whole study, about a minute
 deno run --allow-read --allow-write charts.ts    # draw the charts
 ```
 
 The random seeds are fixed, so you get exactly the same numbers.
 
-The video covers the common bowls, the new shapes and the final check. The 10,000 men and the wrong guesses were added for this repo.
+## How many sits are in here
+
+One sit is one man on one bowl. All of them are saved in `data/`, and `verify.ts` counts them in front of you.
+
+| Test | Sits |
+| --- | ---: |
+| 500 men on 6 common bowls | 3,000 |
+| the same 500 men on 240 new shapes | 120,000 |
+| 1,000 new men on the round bowl, shape 155 and the elongated bowl | 3,000 |
+| 10,000 more men on 7 bowls | 70,000 |
+| 10 sets of guesses, 2,000 men each, on 2 bowls | 40,000 |
+| **Total** | **236,000** |
+
+It sounds like a lot, but one sit is a few lines of plain math and no water is simulated. The whole study runs in about a minute on a home PC and uses no AI while it runs.
+
+The post and the video are about the first three tests. The video says 125,000, because it leaves out the elongated bowl in the final check. The last two tests were added for this repo.
 
 ## What is inside
 
@@ -71,7 +86,8 @@ The video covers the common bowls, the new shapes and the final check. The 10,00
 | `data/2-new-shapes.csv` | the same 500 men on 240 new shapes |
 | `data/3-final-check.csv` | 1,000 new men on the round bowl, shape 155 and the elongated bowl |
 | `data/4-ten-thousand.csv` | 10,000 men on 7 bowls |
-| `data/5-what-if.csv` | both bowls with every assumption changed |
+| `data/5-what-if.csv` | kisses on both bowls for every changed guess |
+| `data/5-what-if-sits.csv` | every sit behind that table, in the same order |
 | `data/walls.csv` | the front wall of all 246 bowls |
 | `src/model.ts` | the man, the swing and the touch |
 | `src/bowls.ts` | the bowls and the generator of new shapes |
