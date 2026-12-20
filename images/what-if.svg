@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 678" role="img" aria-label="It still works when the guesses are wrong" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <rect width="1000" height="678" rx="14" fill="#071426"/>
 <text x="40" y="58" font-size="30" font-weight="700" text-anchor="start" fill="#ffffff">It still works when the guesses are wrong</text>
-<text x="40" y="90" font-size="19" font-weight="400" text-anchor="start" fill="#cfe2f7">Nine wrong guesses tested, shape 155 still kissed 69% to 89% fewer men</text>
+<text x="40" y="90" font-size="19" font-weight="400" text-anchor="start" fill="#cfe2f7">Nine wrong guesses tested, shape 155 still kissed 69% to 90% fewer men</text>
 <circle cx="48" cy="126" r="7" fill="#18a3b8"/>
 <text x="64" y="133" font-size="20" font-weight="400" text-anchor="start" fill="#ffffff">Shape 155</text>
 <circle cx="188" cy="126" r="7" fill="#e0447a"/>
@@ -16,54 +16,54 @@
 <line x1="800" y1="156" x2="800" y2="604" stroke="#1d3a5c" />
 <text x="800" y="632" font-size="18" font-weight="400" text-anchor="middle" fill="#cfe2f7">1,200</text>
 <text x="376" y="184" font-size="19" font-weight="700" text-anchor="end" fill="#ffffff">As in the study</text>
-<line x1="455" y1="178" x2="705.3333333333333" y2="178" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="455" cy="178" r="7" fill="#18a3b8"/>
-<circle cx="705.3333333333333" cy="178" r="7" fill="#e0447a"/>
-<text x="960" y="185" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">82%</text>
+<line x1="461.3333333333333" y1="178" x2="725" y2="178" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="461.3333333333333" cy="178" r="7" fill="#18a3b8"/>
+<circle cx="725" cy="178" r="7" fill="#e0447a"/>
+<text x="960" y="185" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">81%</text>
 <text x="376" y="228" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Hangs straighter, 18 degrees</text>
-<line x1="424.3333333333333" y1="222" x2="608" y2="222" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="424.3333333333333" cy="222" r="7" fill="#18a3b8"/>
-<circle cx="608" cy="222" r="7" fill="#e0447a"/>
-<text x="960" y="229" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">88%</text>
+<line x1="422" y1="222" x2="616.6666666666666" y2="222" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="422" cy="222" r="7" fill="#18a3b8"/>
+<circle cx="616.6666666666666" cy="222" r="7" fill="#e0447a"/>
+<text x="960" y="229" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">90%</text>
 <text x="376" y="272" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Points further forward, 34 degrees</text>
-<line x1="518.3333333333334" y1="266" x2="785" y2="266" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="518.3333333333334" cy="266" r="7" fill="#18a3b8"/>
-<circle cx="785" cy="266" r="7" fill="#e0447a"/>
-<text x="960" y="273" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">69%</text>
+<line x1="512.3333333333334" y1="266" x2="793.6666666666666" y2="266" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="512.3333333333334" cy="266" r="7" fill="#18a3b8"/>
+<circle cx="793.6666666666666" cy="266" r="7" fill="#e0447a"/>
+<text x="960" y="273" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">71%</text>
 <text x="376" y="316" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">True girth, no extra 20%</text>
-<line x1="451" y1="310" x2="696" y2="310" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="451" cy="310" r="7" fill="#18a3b8"/>
-<circle cx="696" cy="310" r="7" fill="#e0447a"/>
-<text x="960" y="317" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">83%</text>
+<line x1="456" y1="310" x2="714" y2="310" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="456" cy="310" r="7" fill="#18a3b8"/>
+<circle cx="714" cy="310" r="7" fill="#e0447a"/>
+<text x="960" y="317" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">82%</text>
 <text x="376" y="360" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Girth plus 40%</text>
-<line x1="461.6666666666667" y1="354" x2="718.3333333333333" y2="354" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="461.6666666666667" cy="354" r="7" fill="#18a3b8"/>
-<circle cx="718.3333333333333" cy="354" r="7" fill="#e0447a"/>
-<text x="960" y="361" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">81%</text>
+<line x1="469.6666666666667" y1="354" x2="733" y2="354" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="469.6666666666667" cy="354" r="7" fill="#18a3b8"/>
+<circle cx="733" cy="354" r="7" fill="#e0447a"/>
+<text x="960" y="361" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">79%</text>
 <text x="376" y="404" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Sits down fast</text>
-<line x1="511.3333333333333" y1="398" x2="766" y2="398" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="511.3333333333333" cy="398" r="7" fill="#18a3b8"/>
-<circle cx="766" cy="398" r="7" fill="#e0447a"/>
-<text x="960" y="405" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">70%</text>
+<line x1="521.3333333333334" y1="398" x2="789" y2="398" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="521.3333333333334" cy="398" r="7" fill="#18a3b8"/>
+<circle cx="789" cy="398" r="7" fill="#e0447a"/>
+<text x="960" y="405" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">69%</text>
 <text x="376" y="448" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Sits down slowly</text>
-<line x1="426.6666666666667" y1="442" x2="653.6666666666666" y2="442" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="426.6666666666667" cy="442" r="7" fill="#18a3b8"/>
-<circle cx="653.6666666666666" cy="442" r="7" fill="#e0447a"/>
-<text x="960" y="449" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">89%</text>
+<line x1="425.6666666666667" y1="442" x2="656.6666666666667" y2="442" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="425.6666666666667" cy="442" r="7" fill="#18a3b8"/>
+<circle cx="656.6666666666667" cy="442" r="7" fill="#e0447a"/>
+<text x="960" y="449" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">90%</text>
 <text x="376" y="492" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Swings twice as long</text>
-<line x1="472" y1="486" x2="719" y2="486" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="472" cy="486" r="7" fill="#18a3b8"/>
-<circle cx="719" cy="486" r="7" fill="#e0447a"/>
-<text x="960" y="493" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">77%</text>
+<line x1="483" y1="486" x2="732.3333333333333" y2="486" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="483" cy="486" r="7" fill="#18a3b8"/>
+<circle cx="732.3333333333333" cy="486" r="7" fill="#e0447a"/>
+<text x="960" y="493" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">75%</text>
 <text x="376" y="536" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Stops twice as fast</text>
-<line x1="429.3333333333333" y1="530" x2="669" y2="530" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="429.3333333333333" cy="530" r="7" fill="#18a3b8"/>
-<circle cx="669" cy="530" r="7" fill="#e0447a"/>
+<line x1="430" y1="530" x2="683.6666666666666" y2="530" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="430" cy="530" r="7" fill="#18a3b8"/>
+<circle cx="683.6666666666666" cy="530" r="7" fill="#e0447a"/>
 <text x="960" y="537" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">89%</text>
 <text x="376" y="580" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">Sits anywhere on the seat</text>
-<line x1="477.66666666666663" y1="574" x2="711.6666666666667" y2="574" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
-<circle cx="477.66666666666663" cy="574" r="7" fill="#18a3b8"/>
-<circle cx="711.6666666666667" cy="574" r="7" fill="#e0447a"/>
+<line x1="478.3333333333333" y1="574" x2="712.6666666666666" y2="574" stroke="#cfe2f7" stroke-width="2" opacity="0.6"/>
+<circle cx="478.3333333333333" cy="574" r="7" fill="#18a3b8"/>
+<circle cx="712.6666666666666" cy="574" r="7" fill="#e0447a"/>
 <text x="960" y="581" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">75%</text>
 <text x="600" y="660" font-size="18" font-weight="400" text-anchor="middle" fill="#cfe2f7">men kissed out of 2,000</text>
 </svg>
